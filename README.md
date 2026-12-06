@@ -93,7 +93,7 @@ flowchart TB
 - RESTful API
 
 ### Database
-- MySQL / PostgreSQL
+- MySQL 
 
 ## 👥 Authors & Project Context
 
