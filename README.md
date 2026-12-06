@@ -29,7 +29,7 @@ flowchart TB
     end
 
     subgraph T3["Tier 3 — Data Layer"]
-        DB[("MySQL / PostgreSQL")]
+        DB[("MySQL")]
     end
 
     UI <-->|"HTTP / JSON"| API
